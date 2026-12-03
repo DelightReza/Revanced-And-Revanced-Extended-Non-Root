@@ -405,6 +405,20 @@
       "match": [
         "amazon-shopping"
       ]
+    },
+    {
+      "name": "AliExpress",
+      "package": "com.alibaba.aliexpresshd",
+      "match": [
+        "aliexpress"
+      ]
+    },
+    {
+      "name": "WhatsApp",
+      "package": "com.whatsapp",
+      "match": [
+        "whatsapp"
+      ]
     }
   ],
   "mods": [
@@ -587,6 +601,30 @@
       "name": "Lavinhoque33",
       "match": [
         "lavinhoque33"
+      ]
+    },
+    {
+      "name": "Hxreborn",
+      "match": [
+        "hxreborn"
+      ]
+    },
+    {
+      "name": "Bettercord",
+      "match": [
+        "bettercord"
+      ]
+    },
+    {
+      "name": "Heval99",
+      "match": [
+        "heval99"
+      ]
+    },
+    {
+      "name": "Mightymich",
+      "match": [
+        "mightymich"
       ]
     }
   ]
