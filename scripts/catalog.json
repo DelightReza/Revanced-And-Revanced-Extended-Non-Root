@@ -419,6 +419,55 @@
       "match": [
         "whatsapp"
       ]
+    },
+    {
+      "name": "Adobe Acrobat",
+      "package": "com.adobe.reader",
+      "match": [
+        "adobe-acrobat"
+      ]
+    },
+    {
+      "name": "Flightradar24",
+      "package": "com.flightradar24free",
+      "match": [
+        "flightradar24"
+      ]
+    },
+    {
+      "name": "Network Analyzer",
+      "package": "net.techet.netanalyzerlite.an",
+      "match": [
+        "network-analyzer"
+      ]
+    },
+    {
+      "name": "Shazam",
+      "package": "com.shazam.android",
+      "match": [
+        "shazam"
+      ]
+    },
+    {
+      "name": "Showly",
+      "package": "com.michaldrabik.showly2",
+      "match": [
+        "showly"
+      ]
+    },
+    {
+      "name": "SmartLife",
+      "package": "com.tuya.smartlife",
+      "match": [
+        "smart"
+      ]
+    },
+    {
+      "name": "TickTick",
+      "package": "com.ticktick.task",
+      "match": [
+        "ticktick"
+      ]
     }
   ],
   "mods": [
@@ -625,6 +674,30 @@
       "name": "Mightymich",
       "match": [
         "mightymich"
+      ]
+    },
+    {
+      "name": "Jagjordi",
+      "match": [
+        "jagjordi"
+      ]
+    },
+    {
+      "name": "Hyzor",
+      "match": [
+        "hyzor"
+      ]
+    },
+    {
+      "name": "Amfakh",
+      "match": [
+        "amfakh"
+      ]
+    },
+    {
+      "name": "Badfella",
+      "match": [
+        "badfella"
       ]
     }
   ]
