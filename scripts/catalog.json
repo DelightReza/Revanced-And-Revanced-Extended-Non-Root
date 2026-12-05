@@ -468,6 +468,20 @@
       "match": [
         "ticktick"
       ]
+    },
+    {
+      "name": "Android Auto",
+      "package": "com.google.android.projection.gearhead",
+      "match": [
+        "android-auto"
+      ]
+    },
+    {
+      "name": "Trakt",
+      "package": "tv.trakt.trakt",
+      "match": [
+        "trakt"
+      ]
     }
   ],
   "mods": [
@@ -704,6 +718,18 @@
       "name": "Rimixyz",
       "match": [
         "rimixyz"
+      ]
+    },
+    {
+      "name": "Gearhead",
+      "match": [
+        "gearhead"
+      ]
+    },
+    {
+      "name": "Forsigh",
+      "match": [
+        "forsigh"
       ]
     }
   ]
