@@ -482,6 +482,13 @@
       "match": [
         "trakt"
       ]
+    },
+    {
+      "name": "tvQuickActions Pro",
+      "package": "dev.vodik7.tvquickactions",
+      "match": [
+        "tvquickactions-pro"
+      ]
     }
   ],
   "mods": [
@@ -730,6 +737,12 @@
       "name": "Forsigh",
       "match": [
         "forsigh"
+      ]
+    },
+    {
+      "name": "Loki",
+      "match": [
+        "loki"
       ]
     }
   ]
