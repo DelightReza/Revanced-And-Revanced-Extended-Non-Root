@@ -489,6 +489,34 @@
       "match": [
         "tvquickactions-pro"
       ]
+    },
+    {
+      "name": "Chess",
+      "package": "com.chess",
+      "match": [
+        "chess"
+      ]
+    },
+    {
+      "name": "@7F140033",
+      "package": "com.medium.reader",
+      "match": [
+        "medium"
+      ]
+    },
+    {
+      "name": "Moovit",
+      "package": "com.tranzmate",
+      "match": [
+        "moovit"
+      ]
+    },
+    {
+      "name": "TradingView",
+      "package": "com.tradingview.tradingviewapp",
+      "match": [
+        "tradingview"
+      ]
     }
   ],
   "mods": [
@@ -743,6 +771,36 @@
       "name": "Loki",
       "match": [
         "loki"
+      ]
+    },
+    {
+      "name": "Prathxm",
+      "match": [
+        "prathxm"
+      ]
+    },
+    {
+      "name": "Hushmessenger",
+      "match": [
+        "hushmessenger"
+      ]
+    },
+    {
+      "name": "Kveld9",
+      "match": [
+        "kveld9"
+      ]
+    },
+    {
+      "name": "Hushthreads",
+      "match": [
+        "hushthreads"
+      ]
+    },
+    {
+      "name": "Hushtumblr",
+      "match": [
+        "hushtumblr"
       ]
     }
   ]
