@@ -517,6 +517,13 @@
       "match": [
         "tradingview"
       ]
+    },
+    {
+      "name": "Gmail",
+      "package": "com.google.android.gm",
+      "match": [
+        "gmail"
+      ]
     }
   ],
   "mods": [
@@ -801,6 +808,18 @@
       "name": "Hushtumblr",
       "match": [
         "hushtumblr"
+      ]
+    },
+    {
+      "name": "Rushiforai",
+      "match": [
+        "rushiforai"
+      ]
+    },
+    {
+      "name": "Bearinmindcat",
+      "match": [
+        "bearinmindcat"
       ]
     }
   ]
