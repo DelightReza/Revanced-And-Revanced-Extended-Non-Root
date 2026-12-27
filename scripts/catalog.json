@@ -821,6 +821,18 @@
       "match": [
         "bearinmindcat"
       ]
+    },
+    {
+      "name": "Kazexor",
+      "match": [
+        "kazexor"
+      ]
+    },
+    {
+      "name": "Kasimeka",
+      "match": [
+        "kasimeka"
+      ]
     }
   ]
 }
